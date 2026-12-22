@@ -76,7 +76,7 @@ class vector{
             return *this;
         }
     //push back
-        T& front() 
+        T& front()
         {
             return data_[0];
         }
@@ -135,3 +135,13 @@ class vector{
         }
         T none;
 };
+//overloading stream insertion operator to give output in cout
+template <typename T>
+inline std::ostream& operator<<(std::ostream& out, const vector<T>& v){
+    out << "{ ";
+    for(std::size_t i =0;i<v.size();i++){
+        out << v[i] << ' ' ;
+    }
+    out << "}";
+    return out;
+}
