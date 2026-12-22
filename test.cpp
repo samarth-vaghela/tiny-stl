@@ -39,4 +39,6 @@ int main(){
     vector<int> veca(5,6);
     vecna.push_back(vector<int>(5,5));
     std::cout << vecna[0][0];
+    vecna.push_back(vector<int>(6,6));
+    std::cout << vecna;
 }
