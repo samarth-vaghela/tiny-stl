@@ -3,7 +3,7 @@
 void print_multi_dim_vector_test(){
     vector<vector<int>>v(5,vector<int>(6,0));
     vector<vector<int>>v2(4,vector<int>(5));
-    std::cout << v << std::endl;
+    std::cout << v <<','<<v2 << std::endl;
 }
 int main(){
     // vector<std::string> vec(5,"abc");
