@@ -1,6 +1,10 @@
 #include <iostream>
 #include "vector.h"
-
+void print_multi_dim_vector_test(){
+    vector<vector<int>>v(5,vector<int>(6,0));
+    vector<vector<int>>v2(4,vector<int>(5));
+    std::cout << v << std::endl;
+}
 int main(){
     // vector<std::string> vec(5,"abc");
     // // vec[15] = "jab";
@@ -34,11 +38,9 @@ int main(){
     // }
     ///////////////////
 
-
+    print_multi_dim_vector_test();
     vector<vector<int>> vecna;
     vector<int> veca(5,6);
     vecna.push_back(vector<int>(5,5));
     std::cout << vecna[0][0];
-    vecna.push_back(vector<int>(6,6));
-    std::cout << vecna;
 }
