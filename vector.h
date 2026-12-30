@@ -16,6 +16,7 @@ class vector{
                 data_[i] = _value;
             }
         }
+        vector(size_t size):capacity_(size),size_(size),data_(std::make_unique<T[]>(capacity_)){}
         vector():capacity_(0), size_(0), data_(std::make_unique<T[]>(0)) {}
         vector(std::initializer_list<T> _list)
         {
